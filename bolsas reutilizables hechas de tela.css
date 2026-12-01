@@ -1,0 +1,178 @@
+
+/* PORTADA NOSOTROS */
+.nosotros-hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+    background:
+    linear-gradient(90deg,
+    rgba(15,55,35,0.92),
+    rgba(20,75,45,0.55)),
+    url("https://images.unsplash.com/photo-1544816155-12df9643f363?w=1600")
+    center/cover no-repeat;
+}
+
+.nosotros-hero div {
+    max-width: 650px;
+}
+
+.nosotros-hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.nosotros-hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* HISTORIA */
+.historia {
+    padding: 80px 12%;
+    text-align: center;
+    background: #f4f7ed;
+}
+
+.historia h2,
+.valores h2 {
+    color: #205538;
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.contenido-nosotros {
+    max-width: 950px;
+    margin: auto;
+}
+
+.contenido-nosotros p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #45594a;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* MISIÓN Y VISIÓN */
+.mision-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 80px 10%;
+    background: #e4f0df;
+}
+
+.caja-nosotros {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+.caja-nosotros:hover {
+    transform: translateY(-10px);
+}
+
+.icono-nosotros {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.caja-nosotros h2 {
+    color: #27613c;
+    margin-bottom: 18px;
+}
+
+.caja-nosotros p {
+    line-height: 1.8;
+    color: #555;
+}
+
+/* VALORES */
+.valores {
+    padding: 90px 8%;
+    text-align: center;
+    background: #f4f7ed;
+}
+
+.valores .descripcion {
+    margin-bottom: 45px;
+    color: #555;
+}
+
+.grid-valores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.valor {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+.valor:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(30,90,45,0.2);
+}
+
+.valor span {
+    font-size: 40px;
+}
+
+.valor h3 {
+    color: #32734a;
+    margin: 18px 0 12px;
+}
+
+.valor p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ENLACE DEL FOOTER */
+.enlace-inicio {
+    color: #c5f58a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.enlace-inicio:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .nosotros-hero {
+        padding: 65px 7%;
+    }
+
+    .nosotros-hero h1 {
+        font-size: 36px;
+    }
+
+    .mision-vision {
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+    }
+
+    .grid-valores {
+        grid-template-columns: 1fr;
+    }
+
+    .historia,
+    .valores {
+        padding: 60px 7%;
+    }
+}
